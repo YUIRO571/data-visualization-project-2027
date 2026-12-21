@@ -13,11 +13,17 @@
 ## Exercise 11: Accessibility Check
 
 ### Chart 1: Python Trend Line (`charts/q1_trends_python.png`)
+
+![Italy nearly closed its internet-use gap with the EU-27 between 2015 and 2026](../charts/q1_trends_python.png)
+
 - **Colorblind safety:** Uses the Okabe-Ito palette (`#0072B2`, `#000000`, `#D55E00`, `#009E73`), which stays distinguishable for protanopia, deuteranopia, and tritanopia.
 - **Not color alone:** EU-27 uses a **dashed** line style (`--`) in addition to color, and the legend lists 2026 endpoints directly.
 - **Readability & contrast:** High-contrast text on white background, clear finding-based title, labeled axes, and explicit source/licence footer.
 
 ### Chart 2: Datawrapper Bar Chart (`charts/q2_2026_datawrapper.png`)
+
+![In 2026, regular internet use ranges from 100% in Norway to 88.4% in Bulgaria](../charts/q2_2026_datawrapper.png)
+
 - **Honest scale:** Bar chart starts at `0` so bar lengths accurately reflect values.
 - **Color & contrast:** Tested with Datawrapper's built-in colorblind check.
 - **Labels:** Full country names (hiding `geo` code and `obs_flag` columns) with direct value labels.
