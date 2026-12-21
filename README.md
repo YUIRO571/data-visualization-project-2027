@@ -87,5 +87,5 @@ python scripts/plot_trends.py
 
 ## 📜 Source & Licence
 
-- **Dataset:** Eurostat (`tin00028`) — *Internet use by individuals*
+- **Dataset:** Eurostat (`tin00028`): *Internet use by individuals*
 - **Licence:** CC BY 4.0 compatible
