@@ -63,14 +63,29 @@ data-visualization-project-2027/
 │   └── exercise-7-and-11-report.md
 └── ai-conversations/                     # AI usage logs
 ```
+# 1. Create and activate a virtual environment
+python3 -m venv .venv
+source .venv/bin/activate
+
+# 2. Install dependencies
+pip install matplotlib
+
+# 3. Run the pipeline
+python scripts/clean_data.py
+python scripts/analyze_data.py
+python scripts/plot_trends.py
+
+---
+
 ## 📝 Reports & Documentation
-Exercise 1: Learning Agreement
 
-Exercise 4: Data Quality & Cleaning Report
+- [Exercise 1 — Learning Agreement](exercises/exercise-1-learning-agreement.md)
+- [Exercise 4 — Data Quality & Cleaning Report](exercises/exercise-4-cleaning-report.md)
+- [Exercises 7 & 11 — Tools Justification & Accessibility Check](exercises/exercise-7-and-11-report.md)
 
-Exercises 7 & 11: Tools Justification & Accessibility Check
+---
 
 ## 📜 Source & Licence
-Dataset: Eurostat (tin00028): Internet use by individuals
 
-Licence: CC BY 4.0 compatible
+- **Dataset:** Eurostat (`tin00028`) — *Internet use by individuals*
+- **Licence:** CC BY 4.0 compatible
