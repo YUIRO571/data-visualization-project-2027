@@ -79,9 +79,9 @@ python scripts/plot_trends.py
 
 ## 📝 Reports & Documentation
 
-- [Exercise 1 — Learning Agreement](exercises/exercise-1-learning-agreement.md)
-- [Exercise 4 — Data Quality & Cleaning Report](exercises/exercise-4-cleaning-report.md)
-- [Exercises 7 & 11 — Tools Justification & Accessibility Check](exercises/exercise-7-and-11-report.md)
+- Exercise 1: [Learning Agreement](exercises/exercise-1-learning-agreement.md)
+- Exercise 4: [Data Quality & Cleaning Report](exercises/exercise-4-cleaning-report.md)
+- Exercises 7 & 11: [Tools Justification & Accessibility Check](exercises/exercise-7-and-11-report.md)
 
 ---
 
