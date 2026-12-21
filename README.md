@@ -63,6 +63,9 @@ data-visualization-project-2027/
 │   └── exercise-7-and-11-report.md
 └── ai-conversations/                     # AI usage logs
 ```
+## 🚀 How to Reproduce
+
+```bash
 # 1. Create and activate a virtual environment
 python3 -m venv .venv
 source .venv/bin/activate
@@ -74,8 +77,6 @@ pip install matplotlib
 python scripts/clean_data.py
 python scripts/analyze_data.py
 python scripts/plot_trends.py
-
----
 
 ## 📝 Reports & Documentation
 
