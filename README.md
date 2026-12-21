@@ -42,6 +42,7 @@ pip install matplotlib
 python scripts/clean_data.py
 python scripts/analyze_data.py
 python scripts/plot_trends.py
+```
 
 ## Source & Licence
 Source: Eurostat (tin00028) : Internet use by individuals
