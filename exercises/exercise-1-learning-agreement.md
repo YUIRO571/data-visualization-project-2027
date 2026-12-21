@@ -19,7 +19,7 @@
 | Gemini | Visualize | Asking AI to write chart code or to help with the layout | Allowed |
 | Gemini | Present | Correcting the grammar and making clearer a text that I wrote | Encouraged |
 
-*(Note: I plan to avoid Restricted uses—such as letting AI compute final numbers or clean data directly—unless strictly necessary, in which case I will verify independently and justify it in Appendix A.)*
+*(Note: I plan to avoid Restricted uses such as letting AI compute final numbers or clean data directly unless strictly necessary, in which case I will verify independently and justify it in Appendix A.)*
 
 ## 3. How I will keep track of my conversations
 - [x] As exports saved in my repository
