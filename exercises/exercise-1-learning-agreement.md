@@ -8,7 +8,8 @@
 
 | AI tool (and model, if known) | Phase | Task | Level in the Learning Agreement |
 | :--- | :--- | :--- | :--- |
-| Gemini | Find | Asking AI where to look for data and for background information | Allowed |
+| Claude | Find | Asking AI where to look for data and for background information | Allowed |
+| Claude | Using AI | Asking AI to help me fill in my personal statement | Allowed |
 | Gemini | Clean | Asking AI to explain an error, or how a tool works | Encouraged |
 | Gemini | Clean | Asking AI to suggest cleaning steps, formulas or code | Allowed |
 | Gemini | Analyze | Asking AI to propose alternative questions, indicators or methods to compare | Encouraged |
