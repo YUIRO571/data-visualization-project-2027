@@ -63,6 +63,12 @@ data-visualization-project-2027/
 │   └── exercise-7-and-11-report.md
 └── ai-conversations/                     # AI usage logs
 ```
+## 📝 Reports & Documentation
+Exercise 1: Learning Agreement
+
+Exercise 4: Data Quality & Cleaning Report
+
+Exercises 7 & 11: Tools Justification & Accessibility Check
 
 ## 📜 Source & Licence
 Dataset: Eurostat (tin00028): Internet use by individuals
