@@ -78,6 +78,7 @@ python scripts/clean_data.py
 python scripts/analyze_data.py
 python scripts/plot_trends.py
 
+```
 ## 📝 Reports & Documentation
 ```
 - Exercise 1: [Learning Agreement](exercises/exercise-1-learning-agreement.md)
