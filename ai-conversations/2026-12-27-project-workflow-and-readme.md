@@ -1,7 +1,7 @@
 # AI Conversation Log — Data Visualization Project (Eurostat `tin00028`)
 
 - **Date:** 21–27 December 2026
-- **Tool:** Gemini
+- **Tool:** Gemini, Claude (claude just to plan the project, brainstorming the ideas on what to build and what not to)
 - **Repository:** `YUIRO571/data-visualization-project-2027`
 - **Purpose:** Structured documentation of AI assistance used for reporting, visualization review, accessibility checks, and GitHub repository presentation.
 
